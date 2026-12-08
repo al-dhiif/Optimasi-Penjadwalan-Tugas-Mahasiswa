@@ -437,7 +437,7 @@ Data yang tidak valid dijawab dengan status `400` dan bidang `error`.
 <p align="center">
 Proyek ini dikembangkan untuk keperluan mata kuliah </br> Desain & Analisis Algoritma | Informatika, Universitas Sebelas Maret
 </br>
-ALYAA NADHIIFAH WIDYANINGRUM </br>
+ALYAA NADHIIFAH </br>
 GITA FLORENSIA ADI </br>
 PHOEBE THEODORE BEATRICE </br>
 RESPANANDA AYUNING TYAS </br>
