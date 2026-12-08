@@ -1,7 +1,10 @@
-# Optimasi Penjadwalan Tugas Mahasiswa => Greedy & Divide and Conquer
+<div align="center">
+  <h1 align="center"> Optimasi Penjadwalan Tugas Mahasiswa </br> Greedy & Divide and Conquer</h1>
 
-> **Aplikasi penyusun jadwal tugas kuliah berbasis algoritma Greedy**  
-> Membandingkan tiga strategi *greedy* untuk memaksimalkan total prioritas tugas yang selesai tepat waktu, lewat antarmuka web maupun terminal.
+Aplikasi penyusun jadwal tugas kuliah berbasis algoritma Greedy
+> Membandingkan tiga strategi *greedy* untuk memaksimalkan total prioritas tugas yang selesai tepat waktu, lewat web dan terminal.
+
+</div>
 
 ---
 
@@ -65,7 +68,7 @@ Dimana:
 - **t** = jam yang sudah terpakai
 - **n** = banyak tugas, **M** = banyak minggu
 
-> Greedy referensi mengikuti pendekatan Gamadrian (2025); rumus skornya disimpulkan dari contoh angka pada penelitian tersebut. Ketiga strategi **tidak menjamin hasil optimal**.
+> Ketiga strategi **tidak menjamin hasil optimal**.
 
 ---
 
@@ -428,11 +431,14 @@ Data yang tidak valid dijawab dengan status `400` dan bidang `error`.
 
 ## 📄 Lisensi
 
-Proyek ini dikembangkan untuk keperluan mata kuliah **Strategi Algoritma | Informatika, Universitas Sebelas Maret**.  
+<p align="center">
+Proyek ini dikembangkan untuk keperluan mata kuliah </br> Desain & Analisis Algoritma | Informatika, Universitas Sebelas Maret
+</br>
 ALYAA NADHIIFAH WIDYANINGRUM </br>
 GITA FLORENSIA ADI </br>
 PHOEBE THEODORE BEATRICE </br>
 RESPANANDA AYUNING TYAS </br>
+</p>
 
 ---
 
