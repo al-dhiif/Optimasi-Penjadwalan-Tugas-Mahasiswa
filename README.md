@@ -417,7 +417,8 @@ Data yang tidak valid dijawab dengan status `400` dan bidang `error`.
 - Kleinberg, J. dan Tardos, É. (2006). *Algorithm Design*. Pearson Addison-Wesley.
 
 ---
-
+<div align="center">
+  
 ## Teknologi yang Digunakan
 
 ![Python](https://img.shields.io/badge/Python-3-blue?style=flat-square&logo=python)
@@ -426,6 +427,8 @@ Data yang tidak valid dijawab dengan status `400` dan bidang `error`.
 ![JavaScript](https://img.shields.io/badge/JavaScript-Interaksi-yellow?style=flat-square&logo=javascript)
 ![Greedy](https://img.shields.io/badge/Algoritma-Greedy-green?style=flat-square)
 ![DnC](https://img.shields.io/badge/Algoritma-Divide%20and%20Conquer-red?style=flat-square)
+
+</div>
 
 ---
 
